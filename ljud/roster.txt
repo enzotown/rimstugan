@@ -1,0 +1,75 @@
+Hitta två ord som låter lika.
+Vad rimmar på sol?
+Vad rimmar på stol?
+Vad rimmar på katt?
+Vad rimmar på hatt?
+Vad rimmar på mus?
+Vad rimmar på hus?
+Vad rimmar på ko?
+Vad rimmar på sko?
+Vad rimmar på boll?
+Vad rimmar på troll?
+Vad rimmar på bil?
+Vad rimmar på pil?
+Vad rimmar på tåg?
+Vad rimmar på våg?
+Vad rimmar på häst?
+Vad rimmar på väst?
+Vad rimmar på kaka?
+Vad rimmar på fika?
+sol och stol!
+stol och sol!
+Nästan. sol rimmar på stol.
+Nästan. stol rimmar på sol.
+katt och hatt!
+hatt och katt!
+Nästan. katt rimmar på hatt.
+Nästan. hatt rimmar på katt.
+mus och hus!
+hus och mus!
+Nästan. mus rimmar på hus.
+Nästan. hus rimmar på mus.
+ko och sko!
+sko och ko!
+Nästan. ko rimmar på sko.
+Nästan. sko rimmar på ko.
+boll och troll!
+troll och boll!
+Nästan. boll rimmar på troll.
+Nästan. troll rimmar på boll.
+bil och pil!
+pil och bil!
+Nästan. bil rimmar på pil.
+Nästan. pil rimmar på bil.
+tåg och våg!
+våg och tåg!
+Nästan. tåg rimmar på våg.
+Nästan. våg rimmar på tåg.
+häst och väst!
+väst och häst!
+Nästan. häst rimmar på väst.
+Nästan. väst rimmar på häst.
+kaka och fika!
+fika och kaka!
+Nästan. kaka rimmar på fika.
+Nästan. fika rimmar på kaka.
+Nästan. Prova igen.
+Bra jobbat! Alla rim är i stugan.
+sol
+stol
+katt
+hatt
+mus
+hus
+ko
+sko
+boll
+troll
+bil
+pil
+tåg
+våg
+häst
+väst
+kaka
+fika

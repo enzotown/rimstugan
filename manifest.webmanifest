@@ -1,0 +1,15 @@
+{
+  "name": "Rimstugan — hitta två ord som låter lika",
+  "short_name": "Rimstugan",
+  "description": "Vad rimmar på sol? Tryck på kortet som låter lika. Sex rim, svensk röst, ingen tidspress. Spel för barn 4–7 år.",
+  "lang": "sv",
+  "start_url": "./",
+  "display": "fullscreen",
+  "orientation": "any",
+  "background_color": "#f8ead0",
+  "theme_color": "#f8ead0",
+  "icons": [
+    { "src": "icon-180.png", "sizes": "180x180", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}
