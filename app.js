@@ -509,7 +509,7 @@ function drawRoom() {
 
   // fönster uppe till vänster, under rubriken
   const ww = Math.min(W * 0.13, 110), wh = ww * 0.86;
-  const wx = Math.max(12, W * 0.035), wy = L.topY + L.titleFs * 1.35;
+  const wx = Math.max(12, W * 0.035), wy = Math.max(80, L.topY + L.titleFs * 1.35);
   rr(wx, wy, ww, wh, 6); ctx.fillStyle = COL.woodD; ctx.fill();
   rr(wx + 5, wy + 5, ww - 10, wh - 10, 4); ctx.fillStyle = COL.sky; ctx.fill();
   ctx.fillStyle = COL.pine;
@@ -528,7 +528,7 @@ function drawRoom() {
 
 function drawTopBar() {
   const fs = L.titleFs;
-  text('Rimstugan', Math.max(12, W * 0.02) + mw('Rimstugan', fs) / 2, L.topY, fs, '#8a6a45', 'center');
+  text('Rimstugan', Math.max(80, W * 0.02) + mw('Rimstugan', fs) / 2, L.topY, fs, '#8a6a45', 'center');
   // stjärnrad uppe till höger
   const n = 6, gap = L.starR * 2.5;
   const x0 = W - Math.max(12, W * 0.02) - L.starR - (n - 1) * gap;
