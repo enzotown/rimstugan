@@ -208,15 +208,17 @@ const RITA = {
     el(-6, -6, 9, 8, '#ffe38a');
   },
   stol() {
-    rr(-30, 14, 60, 9, 4); ctx.fillStyle = COL.woodD; ctx.fill();
+    // a chair seen from the front: back with a top rail and a slat, a seat, four legs
+    ctx.fillStyle = COL.woodD;
+    rr(-20, 18, 7, 22, 3); ctx.fill(); rr(13, 18, 7, 22, 3); ctx.fill();
     ctx.fillStyle = COL.wood;
-    rr(-22, -38, 12, 52, 5); ctx.fill();
-    rr(-22, -38, 12, 52, 5); ctx.fill();
-    rr(-22, -38, 44, 12, 5); ctx.fill();
-    rr(-22, -6, 44, 12, 5); ctx.fill();
-    rr(-21, 22, 10, 24, 4); ctx.fill();
-    rr(11, 22, 10, 24, 4); ctx.fill();
-    rr(-6, -2, 26, 8, 3); ctx.fillStyle = COL.woodD; ctx.fill();
+    rr(-24, -40, 8, 54, 4); ctx.fill(); rr(16, -40, 8, 54, 4); ctx.fill();
+    rr(-26, -42, 52, 11, 5); ctx.fill();
+    rr(-22, -20, 44, 7, 3); ctx.fill();
+    ctx.beginPath(); ctx.moveTo(-24, 8); ctx.lineTo(24, 8); ctx.lineTo(32, 22); ctx.lineTo(-32, 22); ctx.closePath(); ctx.fill();
+    rr(-32, 20, 64, 6, 3); ctx.fillStyle = COL.woodD; ctx.fill();
+    ctx.fillStyle = COL.wood;
+    rr(-31, 24, 8, 22, 3); ctx.fill(); rr(23, 24, 8, 22, 3); ctx.fill();
   },
   katt() {
     el(0, 16, 25, 18, '#c9a17e');
@@ -264,8 +266,10 @@ const RITA = {
   },
   ko() {
     rr(-26, -4, 52, 32, 10); ctx.fillStyle = '#fbf7f2'; ctx.fill();
+    ctx.strokeStyle = '#8a7f75'; ctx.lineWidth = 2.5; ctx.stroke();
     el(-14, 6, 9, 7, '#4a423c'); el(8, 16, 8, 6, '#4a423c'); el(20, 2, 6, 5, '#4a423c');
     rr(-40, -18, 24, 24, 8); ctx.fillStyle = '#fbf7f2'; ctx.fill();
+    ctx.strokeStyle = '#8a7f75'; ctx.lineWidth = 2.5; ctx.stroke();
     ctx.fillStyle = '#e8d7c2';
     rr(-40, -22, 24, 8, 4); ctx.fill();
     tri([-38, -22], [-42, -34], [-32, -24], '#d8c7ae');
@@ -276,6 +280,9 @@ const RITA = {
     ctx.fillStyle = '#4a423c';
     [-20, -8, 12, 22].forEach(x => { rr(x, 26, 7, 18, 3); ctx.fill(); });
     el(4, 26, 8, 6, '#f0b7bd');
+    ctx.strokeStyle = '#8a7f75'; ctx.lineWidth = 3; ctx.lineCap = 'round';
+    ctx.beginPath(); ctx.moveTo(26, 2); ctx.quadraticCurveTo(36, 8, 34, 24); ctx.stroke();
+    el(34, 26, 3.5, 4.5, '#4a423c');
   },
   sko() {
     // sula
