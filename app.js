@@ -10,6 +10,11 @@
 const cv = document.getElementById('c');
 const ctx = cv.getContext('2d');
 
+/* Skolappar's snippet (class mode): one game of six rhymes is a round; its result is the share
+   of the rhymes found at the first try. */
+const report = (name, value) => window.skolappar?.event(name, value);
+let forstaForsok = 0;
+
 const COL = {
   ink: '#3f3a34', dim: '#7d766c', cream: '#fffaf3', paper: '#fffdf7',
   wall1: '#f8ead0', wall2: '#efd7b0', plank: 'rgba(150,113,70,.16)',
@@ -805,6 +810,8 @@ function start() {
   G.screen = 'spel';
   G.val = null; G.fel = 0; G.felOrd = null; G.hintOrd = null; G.pop = -9;
   G.startT = G.t;
+  forstaForsok = 0;
+  report('round_start');
   fraga();
   speak('Hitta två ord som låter lika.', true);
 }
@@ -820,6 +827,7 @@ function valj(ord) {
   const r = rundaNu();
   if (ord === r.rhyme) {
     G.val = ord; G.rattT = G.t; G.until = G.t + 1.7;
+    if (G.fel === 0) forstaForsok++;
     G.stjarnor = Math.min(6, G.stjarnor + 1);
     G.shelf.push([r.target, r.rhyme]);
     G.pop = 0;
@@ -836,6 +844,7 @@ function valj(ord) {
   } else {
     G.fel++; G.felOrd = ord; G.felT = G.t;
     SND.fel();
+    report('hint');
     if (G.fel >= 2) {
       G.hintOrd = r.rhyme; G.hintT = G.t;
       SND.hint();
@@ -854,6 +863,7 @@ function nasta() {
     G.screen = 'fest';
     G.val = null;
     G.dans = G.t;
+    report('round_done', Math.round(100 * forstaForsok / G.rundor.length));
     SND.win();
     speak('Bra jobbat! Alla rim är i stugan.', true);
     for (let i = 0; i < 40; i++) {
